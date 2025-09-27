@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Your Free Site</title>
+</head>
+<body>
+  <main style="font-family: system-ui, sans-serif; max-width: 720px; margin: 4rem auto; padding: 0 1rem;">
+    <h1>Hello — this is your free GitHub Pages site 👋</h1>
+    <p>Replace this content with your portfolio, landing page, or demo.</p>
+    <ul>
+      <li>Use <code>index.html</code> for the homepage.</li>
+      <li>Put other pages as <code>about.html</code>, <code>contact.html</code>, etc.</li>
+    </ul>
+    <p>Made with 💙 — edit and push updates anytime.</p>
+  </main>
+</body>
+</html>
